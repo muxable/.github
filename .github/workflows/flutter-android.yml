@@ -102,5 +102,5 @@ jobs:
           packageName: ${{ inputs.package-name }}
           releaseFiles: ${{ inputs.working-directory }}/build/app/outputs/bundle/release/app-release.aab
           tracks: ${{ github.event_name == 'release' && 'production' || 'internal' }}
-          status: ${{ github.event_name == 'release' && 'completed' || 'draft' }}
+          status: completed
           mappingFile: ${{ inputs.working-directory }}/build/app/outputs/mapping/release/mapping.txt
